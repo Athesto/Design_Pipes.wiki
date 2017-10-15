@@ -1,4 +1,4 @@
-[[[https://image.flaticon.com/icons/svg/8/8927.svg|alt="Design Pipes Logo"|height=256px|width=256px]]](https://github.com/Athesto/Design_Pipes)
+[[[https://image.flaticon.com/icons/svg/8/8927.svg|alt="Design Pipes Logo"|height=100%|width=100%]]](https://github.com/Athesto/Design_Pipes)
 
 Design_Pipes
 =============
